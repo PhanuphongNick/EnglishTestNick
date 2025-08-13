@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>แบบฝึกอ่านและแปลคำศัพท์</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🎯 แบบฝึกอ่านและแปลคำศัพท์</h1>
+<p>ตอบทีละ 5 คำ</p>
+
+<div id="quiz-container"></div>
+<div id="result"></div>
+
+<div id="info-box">
+    <button class="close-btn" onclick="closeInfoBox()">❌</button>
+    <div id="stats"></div>
+    <div id="correct-answers"></div>
+    <div id="all-words-box"></div>
+</div>
+
+<div id="credit-overlay">
+  <div id="credit-popup">
+    <button class="close-btn" onclick="closeCredit()">❌</button>
+    <h3>⊛ เครดิตผู้สร้าง</h3>
+    <p>สร้างโดย: นาย ภาณุพงศ์ ทองประเสริฐ</p>
+    <p>รหัสประจำตัวนักศึกษา: 68124580112</p>
+    <p>คณะ: คณะวิทยาการจัดการ</p>
+    <p>สาขา: การจัดการธุรกิจการค้าสมัยใหม่</p>
+    <p>ติดต่อผู้สร้าง: 
+      <a href="https://web.facebook.com/phanuphong.thongprasored/?locale=th_TH" target="_blank">Facebook</a>
+    </p>
+  </div>
+</div>
+
+<div id="confetti"></div>
+
+<div>
+<button onclick="startQuiz()">เริ่มใหม่</button>
+<button onclick="resetStats()">รีเซ็ตสถิติ</button>
+<button onclick="showAllWords()">📖 ดูคำทั้งหมด</button>
+<button onclick="showCorrectAnswers()">✅ คำที่ตอบถูก</button>
+</div>
+
+<button class="credit-btn" onclick="showCredit()">⊛</button>
+
+<script src="script.js"></script>
+</body>
+</html>
